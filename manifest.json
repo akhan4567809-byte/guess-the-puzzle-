@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Guess the Puzzle",
+  "short_name": "Puzzle",
+  "description": "Quick-fire quiz and number puzzles. Endless mode, streaks and best scores.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e7c86",
+  "theme_color": "#0e7c86",
+  "categories": ["games", "education"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
